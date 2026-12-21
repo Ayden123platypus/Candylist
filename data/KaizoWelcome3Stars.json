@@ -6,9 +6,7 @@
   "description": "Made for the Community Package mod? The mod isn't out yet, so this can't be confirmed yet.",
   "download": "levels/Kaizo%20welcome.xml",
   "image": "images/Kaizo%20welcome.webp",
-  "tags": [
-"short", "pauseless", "gravity", "pumps"
-  ],
+  "tags": ["short", "pauseless", "gravity", "pumps"],
   "records": [
     {
       "user": "arbicruncho",
@@ -28,7 +26,7 @@
     },
     {
       "user": "sictreoang",
-      "link": "https://youtu.be/DA7mRaIqdqs"
+      "link": "https://youtube.com/watch?v=DA7mRaIqdqs"
     }
   ]
 }
