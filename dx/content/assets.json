@@ -1,13 +1,10 @@
 {
-  "fonts": [
-    "fonts/Cafe24DongdongRegular.otf",
+  "fonts": ["fonts/Cafe24DongdongRegular.otf",
     "fonts/KNMaiyuan-Regular.ttf",
     "fonts/MPLUSRounded1c-Medium.ttf",
     "fonts/PlaypenSans-SemiBold.ttf",
-    "fonts/gooddog_new-webfont.ttf"
-  ],
-  "images": [
-    "images/CutTheRopeDXLogo.webp",
+    "fonts/gooddog_new-webfont.ttf"],
+  "images": ["images/CutTheRopeDXLogo.webp",
     "images/backgrounds/bgr_01_p1.webp",
     "images/backgrounds/bgr_01_p2.webp",
     "images/backgrounds/bgr_02_p1.webp",
@@ -232,10 +229,8 @@
     "images/water_tile.webp",
     "images/xmas_hat_logo.webp",
     "images/zepto_loaderbar.webp",
-    "images/zeptolab_logo_anim.webp"
-  ],
-  "sounds": [
-    "sounds/game_music.ogg",
+    "images/zeptolab_logo_anim.webp"],
+  "sounds": ["sounds/game_music.ogg",
     "sounds/game_music2.ogg",
     "sounds/game_music3.ogg",
     "sounds/game_music4.ogg",
@@ -447,6 +442,5 @@
     "sounds/sfx/win.ogg",
     "sounds/sfx/wings_bomb.ogg",
     "sounds/sfx/xmas_bell.ogg",
-    "sounds/sfx/zepto_logo_bubbles.ogg"
-  ]
+    "sounds/sfx/zepto_logo_bubbles.ogg"]
 }

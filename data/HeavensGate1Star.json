@@ -6,8 +6,6 @@
   "description": "Part of the Ascension to Heaven mod.",
   "download": "levels/Heaven%27s%20Gate.xml",
   "image": "images/Heaven%27s%20Gate.webp",
-  "tags": [
-    "pauses", "pumps", "precision", "slow", "long"
-  ],
+  "tags": ["pauses", "pumps", "precision", "slow", "long"],
   "records": []
 }

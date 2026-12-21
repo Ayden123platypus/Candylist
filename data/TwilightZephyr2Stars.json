@@ -6,9 +6,7 @@
   "description": "Part of the Ascension to Heaven Mod.",
   "download": "levels/Twilight%20Zephyr.xml",
   "image": "images/Twilight%20Zephyr.webp",
-  "tags": [
-    "pauseless", "gravity", "pumps", "gimmick", "precision", "long"
-  ],
+  "tags": ["pauseless", "gravity", "pumps", "gimmick", "precision", "long"],
   "records": [
     {
       "user": "Fachi",

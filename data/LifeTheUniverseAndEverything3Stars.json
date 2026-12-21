@@ -6,8 +6,6 @@
   "description": "Part of the Ascension to Heaven Mod.",
   "download": "levels/Life%2C%20The%20Universe%2C%20and%20Everything.xml",
   "image": "images/Life%2C%20The%20Universe%2C%20and%20Everything.webp",
-  "tags": [
-    "pauseless", "pumps", "precision", "long", "complicated"
-  ],
+  "tags": ["pauseless", "pumps", "precision", "long", "complicated"],
   "records": []
 }

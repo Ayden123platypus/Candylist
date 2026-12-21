@@ -6,8 +6,6 @@
   "description": "Part of the Ascension to Heaven Mod.",
   "download": "levels/Spikey%20Fish%20Love.xml",
   "image": "images/Spikey%20Fish%20Love.webp",
-  "tags": [
-    "pauseless", "pumps", "long", "fast"
-  ],
+  "tags": ["pauseless", "pumps", "long", "fast"],
   "records": []
 }
