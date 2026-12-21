@@ -3,11 +3,9 @@
   "creators": ["Starglow Studios"],
   "verifier": "Fachi",
   "verification": "https://www.youtube.com/watch?v=aL6G7e31JVc",
-  "description": "",
   "download": "levels/TheCandysLeapOfFaith.xml",
   "image": "images/TheCandysLeapOfFaith.webp",
-  "tags": [
-"pauseless", "pumps", "long"],
+  "tags": ["pauseless", "pumps", "long"],
   "records": [
   ]
 }
