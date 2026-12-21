@@ -6,8 +6,6 @@
   "description": "",
   "download": "levels/Yip%20Spike%20Attack.xml",
   "image": "images/Yip%20Spike%20Attack.webp",
-  "tags": [
-    "pauseless", "gravity", "fast"
-  ],
+  "tags": ["pauseless", "gravity", "fast"],
   "records": []
 }
