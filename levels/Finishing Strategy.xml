@@ -1,0 +1,51 @@
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - >
+ 
+    Created using Cut the Rope Level Editor:
+    https://adriandrummis.github.io/CutTheRopeEditor/
+ 
+<- - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+ 
+<map>
+ 
+    <layer name="settings">
+        <map gridSize="32" width="320" height="480" />
+        <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" />
+    </layer>
+ 
+    <layer name="Objects">
+        <spike4 x="192" y="354" angle="-90" size="4" toggled="1" />
+        <spike2 x="188" y="462" angle="90" size="1" />
+        <spike2 x="192" y="338" angle="90" size="1" />
+        <electro x="222" y="320" initialDelay="" offTime="2" onTime="2" angle="180" size="5" />
+        <electro x="209" y="133" initialDelay="" offTime="2" onTime="2" angle="90" size="5" />
+        <electro x="246" y="207" initialDelay="" offTime="2" onTime="2" angle="180" size="5" />
+        <spike4 x="124" y="153" angle="0" size="3" toggled="1" />
+        <spike2 x="109" y="171" angle="90" size="3" />
+        <spike2 x="202" y="329" angle="0" size="1" />
+        <spike2 x="165" y="329" angle="0" size="2" />
+        <spike2 x="202" y="180" angle="90" size="1" />
+        <spike2 x="152" y="109" angle="180" size="2" />
+        <spike2 x="285" y="108" angle="0" size="4" />
+        <spike2 x="273" y="201" angle="90" size="4" />
+        <spike2 x="109" y="307" angle="90" size="4" />
+        <spike2 x="108" y="418" angle="90" size="3" />
+        <sock x="45" y="312" group="1" angle="90" />
+        <spike2 x="37" y="322" angle="0" size="4" />
+        <spike2 x="12" y="283" angle="90" size="2" />
+        <spike2 x="32" y="241" angle="0" size="4" />
+        <tutorialText x="42" y="16" locale="en" text="Finishing Strategy by FTFW " width="160" />
+        <pump x="76" y="123" angle="0" />
+        <pump x="76" y="157" angle="0" />
+        <spike2 x="273" y="372" angle="90" size="4" />
+        <spike2 x="202" y="236" angle="90" size="4" />
+        <spike4 x="286" y="247" angle="0" size="4" toggled="1" />
+        <sock x="253" y="129" group="1" angle="-165" />
+        <target x="122" y="391" />
+        <pump x="151" y="427" angle="0" />
+        <bouncer1 x="260" y="401" angle="-74" size="2" />
+        <candy x="147" y="226" />
+        <pump x="292" y="80" angle="135" />
+        <gravitySwitch x="45" y="190" />
+    </layer>
+ 
+</map>
