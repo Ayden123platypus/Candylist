@@ -1,1 +1,1 @@
-Github repository for the Cut The Rope Kaizo Levels List.
+Github repository for the Candylist.
