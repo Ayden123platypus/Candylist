@@ -9,7 +9,7 @@ const scale = 3;
  * @returns {Number}
  */
 export function score(rank) {
-  if (rank > 150) {
+  if (rank > 100000) {
     return 0;
   }
 
