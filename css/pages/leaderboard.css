@@ -91,3 +91,11 @@
 .page-leaderboard .player .table a:hover {
   text-decoration: underline;
 }
+.page-leaderboard .player.not-found {
+  min-height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.page-leaderboard .player.not-found h1 {
+  font-size: 4rem;
+}
