@@ -86,23 +86,30 @@ export default {
     }
   },
   async mounted() {
-    const [leaderboard, err] = await fetchLeaderboard();
-    this.leaderboard = leaderboard;
-    this.err = err;
+      const [leaderboard, err] = await fetchLeaderboard();
+      this.leaderboard = leaderboard;
+      this.err = err;
 
-    const playerId = this.$route.params.id;
-    if (playerId) {
-      const index = leaderboard.findIndex(
-        player => player.user.toLowerCase() === playerId.toLowerCase()
-      );
-      if (index !== -1) {
-        this.selected = index;
+      this.selectPlayer(this.$route.params.id);
+
+      this.loading = false;
+  },
+  watch: {
+      "$route.params.id"(playerId) {
+          this.selectPlayer(playerId);
       }
-    }
-
-    this.loading = false;
   },
   methods: {
-    localize
+      localize,
+
+      selectPlayer(playerId) {
+          const index = playerId
+              ? this.leaderboard.findIndex(
+                  player => player.user.toLowerCase() === playerId.toLowerCase()
+              )
+              : 0;
+        
+          this.selected = index === -1 ? 0 : index;
+      }
   }
 };
