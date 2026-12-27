@@ -42,49 +42,37 @@ export default {
                     </table>
                 </div>
                 <div class="player-container">
-                    <div class="player">
+                    <div class="player" v-if="entry">
                         <h1>#{{ selected + 1 }} {{ entry.user }}</h1>
                         <h3>{{ entry.total }}</h3>
                         <h2 v-if="entry.verified.length > 0">Verified ({{ entry.verified.length }})</h2>
                         <table class="table">
                             <tr v-for="score in entry.verified">
-                                <td class="rank">
-                                    <p>#{{ score.rank }}</p>
-                                </td>
+                                <td class="rank"><p>#{{ score.rank }}</p></td>
                                 <td class="level">
                                     <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
-                                <td class="score">
-                                    <p>+{{ localize(score.score) }}</p>
-                                </td>
+                                <td class="score"><p>+{{ localize(score.score) }}</p></td>
                             </tr>
                         </table>
                         <h2 v-if="entry.completed.length > 0">Completed ({{ entry.completed.length }})</h2>
                         <table class="table">
                             <tr v-for="score in entry.completed">
-                                <td class="rank">
-                                    <p>#{{ score.rank }}</p>
-                                </td>
+                                <td class="rank"><p>#{{ score.rank }}</p></td>
                                 <td class="level">
                                     <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
-                                <td class="score">
-                                    <p>+{{ localize(score.score) }}</p>
-                                </td>
+                                <td class="score"><p>+{{ localize(score.score) }}</p></td>
                             </tr>
                         </table>
                         <h2 v-if="entry.progressed.length > 0">Progressed ({{ entry.progressed.length }})</h2>
                         <table class="table">
                             <tr v-for="score in entry.progressed">
-                                <td class="rank">
-                                    <p>#{{ score.rank }}</p>
-                                </td>
+                                <td class="rank"><p>#{{ score.rank }}</p></td>
                                 <td class="level">
                                     <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
-                                <td class="score">
-                                    <p>+{{ localize(score.score) }}</p>
-                                </td>
+                                <td class="score"><p>+{{ localize(score.score) }}</p></td>
                             </tr>
                         </table>
                     </div>
@@ -97,30 +85,23 @@ export default {
       return this.leaderboard[this.selected];
     }
   },
-async mounted() {
+  async mounted() {
     const [leaderboard, err] = await fetchLeaderboard();
     this.leaderboard = leaderboard;
-    const playerId = this.$route.params.id;
-        if (playerId) {
-            const index = leaderboard.findIndex(
-                player => player.user.toLowerCase() === playerId.toLowerCase()
-            );
-        if (index !== -1) {
-            this.selected = index;
-        }
-    }
     this.err = err;
+
     const playerId = this.$route.params.id;
     if (playerId) {
-        const index = leaderboard.findIndex(
-            player => player.user.toLowerCase() === playerId.toLowerCase()
-        );
-        if (index !== -1) {
-            this.selected = index;
-        }
+      const index = leaderboard.findIndex(
+        player => player.user.toLowerCase() === playerId.toLowerCase()
+      );
+      if (index !== -1) {
+        this.selected = index;
+      }
     }
+
     this.loading = false;
-},
+  },
   methods: {
     localize
   }
