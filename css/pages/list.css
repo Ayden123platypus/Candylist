@@ -191,3 +191,9 @@
   opacity: 0;
   transform: translateY(-12px);
 }
+
+.page-list .level-container .not-found {
+  font-size: 4rem;
+  font-weight: 700;
+  text-align: center;
+}
