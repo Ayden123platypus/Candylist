@@ -76,6 +76,9 @@ export default {
                             </tr>
                         </table>
                     </div>
+                    <div v-else class="player not-found">
+                        <h1>404</h1>
+                    </div>
                 </div>
             </div>
         </main>
@@ -109,7 +112,7 @@ export default {
               )
               : 0;
         
-          this.selected = index === -1 ? 0 : index;
+          this.selected = index;
       }
   }
 };
