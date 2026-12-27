@@ -34,9 +34,9 @@ export default {
                                 <p class="type-label-lg">{{ localize(ientry.total) }}</p>
                             </td>
                             <td class="user" :class="{ 'active': selected == i }">
-                                <button @click="selected = i">
+                                <a :href="`/player/${encodeURIComponent(ientry.user)}`">
                                     <span class="type-label-lg">{{ ientry.user }}</span>
-                                </button>
+                                </a>
                             </td>
                         </tr>
                     </table>
@@ -97,12 +97,21 @@ export default {
       return this.leaderboard[this.selected];
     }
   },
-  async mounted() {
+async mounted() {
     const [leaderboard, err] = await fetchLeaderboard();
     this.leaderboard = leaderboard;
     this.err = err;
+    const playerId = this.$route.params.id;
+    if (playerId) {
+        const index = leaderboard.findIndex(
+            player => player.user.toLowerCase() === playerId.toLowerCase()
+        );
+        if (index !== -1) {
+            this.selected = index;
+        }
+    }
     this.loading = false;
-  },
+},
   methods: {
     localize
   }
