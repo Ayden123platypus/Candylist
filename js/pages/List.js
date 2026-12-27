@@ -77,7 +77,8 @@ export default {
                     </table>
                 </div>
                 <div v-else class="level" style="height: 100%; justify-content: center; align-items: center;">
-                    <p>(ノಠ益ಠ)ノ彡┻━┻</p>
+                    <p v-if="selected < 0 || selected >= list.length" class="not-found">404</p>
+                    <p v-else>(ノಠ益ಠ)ノ彡┻━┻</p>
                 </div>
             </div>
             <div class="level-preview">
