@@ -34,7 +34,7 @@ export default {
                                 <p class="type-label-lg">{{ localize(ientry.total) }}</p>
                             </td>
                             <td class="user" :class="{ 'active': selected == i }">
-                                <a :href="`/player/${encodeURIComponent(ientry.user)}`">
+                                <a :href="`/leaderboard/${encodeURIComponent(ientry.user)}`">
                                     <span class="type-label-lg">{{ ientry.user }}</span>
                                 </a>
                             </td>
