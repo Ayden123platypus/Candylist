@@ -100,6 +100,15 @@ export default {
 async mounted() {
     const [leaderboard, err] = await fetchLeaderboard();
     this.leaderboard = leaderboard;
+    const playerId = this.$route.params.id;
+        if (playerId) {
+            const index = leaderboard.findIndex(
+                player => player.user.toLowerCase() === playerId.toLowerCase()
+            );
+        if (index !== -1) {
+            this.selected = index;
+        }
+    }
     this.err = err;
     const playerId = this.$route.params.id;
     if (playerId) {
