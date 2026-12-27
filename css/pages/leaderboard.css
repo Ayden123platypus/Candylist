@@ -46,7 +46,7 @@
 .page-leaderboard .board .user {
   width: 100%;
 }
-.page-leaderboard .board .user button {
+.page-leaderboard .board .user a {
   background-color: var(--color-background);
   color: var(--color-on-background);
   border: none;
