@@ -43,25 +43,28 @@
   padding: 1rem;
   text-align: end;
 }
+
 .page-leaderboard .board .user {
   width: 100%;
 }
 .page-leaderboard .board .user a {
+  display: block;
   background-color: var(--color-background);
   color: var(--color-on-background);
   border: none;
   border-radius: 0.5rem;
   padding: 1rem;
   text-align: start;
+  text-decoration: none;
   word-break: normal;
   overflow-wrap: anywhere;
-}
-.page-leaderboard .board .user button:hover {
-  background-color: var(--color-background-hover);
-  color: var(--color-on-background-hover);
   cursor: pointer;
 }
-.page-leaderboard .board .user.active button {
+.page-leaderboard .board .user a:hover {
+  background-color: var(--color-background-hover);
+  color: var(--color-on-background-hover);
+}
+.page-leaderboard .board .user.active a {
   background-color: var(--color-primary);
   color: var(--color-on-primary);
 }
