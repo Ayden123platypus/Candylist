@@ -6,5 +6,10 @@
   "download": "levels/Self-deprecation.xml",
   "image": "images/Self-deprecation.webp",
   "tags": ["pauseless", "gimmick", "slow", "long"],
-  "records": []
+  "records": [
+    {
+      "user": "ploliugoy",
+      "link": "https://www.youtube.com/watch?v=BukFW_RY3Ms"
+    }
+  ]
 }
